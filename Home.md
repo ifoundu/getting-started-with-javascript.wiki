@@ -1,6 +1,6 @@
 Welcome to the getting-started-with-javascript wiki!
 
-![](https://raw.githubusercontent.com/wiki/ifoundu/getting-started-with-javascript/huangBiling1.png)
+![](https://raw.githubusercontent.com/wiki/ifoundu/getting-started-with-javascript/huangBiLing1.png)
 
 ![test](https://raw.githubusercontent.com/wiki/ifoundu/getting-started-with-javascript/huangBiling2.png)
 
